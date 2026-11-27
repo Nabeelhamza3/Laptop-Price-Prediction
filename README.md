@@ -100,7 +100,7 @@ Laptop_Price_Prediction/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone YOUR_GITHUB_REPOSITORY_URL](https://github.com/Nabeelhamza3/Laptop-Price-Prediction
 ```
 
 ### Step 2: Open the Project
