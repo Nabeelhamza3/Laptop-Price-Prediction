@@ -151,4 +151,3 @@ python -m streamlit run app.py
 
 ---
 
-⭐ If you find this project interesting, consider giving it a star!
